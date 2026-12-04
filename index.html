@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gotita: Misión Agua</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="contenedor">
+<header>
+<span class="etiqueta">JUEGO EDUCATIVO</span>
+<div class="gota-logo">💧</div>
+<h1>Gotita: Misión Agua</h1>
+<p class="subtitulo">¡Cada buena decisión salva agua!</p>
+</header>
+
+<section id="pantallaInicio">
+<div class="ilustracion">🌎</div>
+<h2>¡El planeta necesita tu ayuda!</h2>
+<p>Completa las misiones, gana puntos y evita desperdiciar agua.</p>
+<ul class="instrucciones">
+<li>✅ Respuesta correcta: <b>+10 puntos</b></li>
+<li>🔥 Tres aciertos seguidos: <b>+5 puntos extra</b></li>
+<li>❤️ Tienes 3 vidas. ¡Cuídalas!</li>
+</ul>
+<button id="botonIniciar" class="principal">Comenzar misión</button>
+</section>
+
+<section id="pantallaJuego" class="oculto">
+<div class="panel-datos">
+<div class="dato"><span>PUNTOS</span><strong id="puntos">0</strong></div>
+<div class="dato"><span>VIDAS</span><strong id="vidas">❤️❤️❤️</strong></div>
+<div class="dato"><span>RACHA</span><strong id="racha">0 🔥</strong></div>
+</div>
+<div class="progreso-texto"><span id="textoProgreso">Misión 1 de 8</span><span id="porcentaje">0%</span></div>
+<div class="barra-fondo"><div id="barraProgreso"></div></div>
+<div class="personaje">💧</div>
+<p id="categoria" class="categoria">EN CASA</p>
+<h2 id="pregunta"></h2>
+<div id="opciones" class="opciones"></div>
+<p id="mensaje" class="mensaje" aria-live="polite">Elige la mejor opción.</p>
+<button id="botonSiguiente" class="principal oculto">Siguiente misión →</button>
+</section>
+
+<section id="pantallaFinal" class="oculto">
+<div id="iconoFinal" class="ilustracion">🏆</div>
+<h2 id="tituloFinal">¡Misión completada!</h2>
+<p id="resultado"></p>
+<div class="resumen">
+<div><strong id="puntosFinal">0</strong><span>PUNTOS</span></div>
+<div><strong id="aciertosFinal">0</strong><span>ACIERTOS</span></div>
+</div>
+<p id="mensajeFinal" class="mensaje-final"></p>
+<button id="botonReiniciar" class="principal">Jugar otra vez</button>
+</section>
+<footer>Pequeñas acciones, grandes cambios. 💙</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
